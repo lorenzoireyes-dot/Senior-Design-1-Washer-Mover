@@ -6,18 +6,20 @@
 
 ## Objective
 
-Integrate the washer positioning project's MATLAB interface, camera based object detection, motor control, encoder feedback, electronics, and mechanical fixtures into a working prototype. This folder documents the latest uploaded design files and a recorded test run, rather than claiming final performance or full autonomous operation.
+Integrate the washer positioning project's MATLAB interface, camera based object detection, motor control, encoder feedback, electronics, and mechanical fixtures into a working prototype. This folder documents the completed milestone, including the final engineering report, integrated prototype design files, and recorded demonstrations. Completion of the milestone does not imply that every performance requirement was fully satisfied.
 
 ## What is included
 
 | Area | Files and purpose |
 | --- | --- |
+| [Final engineering report](milestone4_g18.pdf) | Final design documentation, requirements evaluation, results, limitations, and recommendations |
 | [MATLAB and Simulink](Matlab%20Code/) | [Current App Designer GUI](Matlab%20Code/milestone4.mlapp), [game board model](Matlab%20Code/GameBoard_Fall26.slx), and [motor model](Matlab%20Code/MotorModel_Sp23_V22b.slx) |
 | [Encoder interface](Matlab%20Code/) | [MATLAB System object](Matlab%20Code/Encoder_arduino.m), [C++ support](Matlab%20Code/encoder_arduino.cpp), and [header](Matlab%20Code/encoder_arduino.h) for Arduino quadrature encoder readings |
 | [Electrical schematic](Electrical%20Schematic/ECE4950_Group18_Electrical_Schematic_Rev1.1.pdf) | Revision 1.1 PDF of the group electrical design |
 | [3D print files](3d_print_files/) | SolidWorks parts and STL exports for the first and second design iterations, a motor holder, servo attachment, and board holder |
 | [Prototype photos and GUI images](pictures/Prototype%201/) | Prototype photographs, camera and washer detection examples, a selection test, GUI test, and a bug image |
-| [Recorded test](Video/Test%20Run.mp4) | Short demonstration video uploaded with this milestone |
+| [MK2 drawings and vision evidence](pictures/Prototype%202/) | Mechanical drawings, image masks, difference images, and labeled washer detections |
+| [Recorded test](Video/Test%20Run.mp4) and [assembly video](Video/assembly%20with%20video%283%29.mp4) | Prototype operation and assembly demonstrations |
 
 ## System architecture
 
@@ -30,7 +32,9 @@ The [encoder MATLAB class](Matlab%20Code/Encoder_arduino.m) declares an external
 **Mechanical iterations**
 
 - [MK1 motor and camera holder](3d_print_files/MK1/SeniorDesign_motor%26camholder_pic_MK1.png), with a native SolidWorks part and STL.
-- [MK2 updated part](3d_print_files/MK2/SeniorDesignMK2.SLDPRT) and [STL export](3d_print_files/MK2/SeniorDesignMK2.STL).
+- [MK2 base](3d_print_files/MK2/Senior%20Design%20Base.SLDPRT) and [STL](3d_print_files/MK2/Senior%20Design%20Base.STL).
+- [MK2 base lid](3d_print_files/MK2/Base%20Lid.SLDPRT), [cam attachment](3d_print_files/MK2/Cam%20attachment.SLDPRT), and [cam extension](3d_print_files/MK2/Cam%20Extension.SLDPRT).
+- [MK2 engineering drawings](pictures/Prototype%202/), including the base, lid, cam attachment, motor holder, and game board holder.
 - [MK2 motor holder](3d_print_files/MK2/motor_holder.SLDPRT), plus [STL](3d_print_files/MK2/motor_holder.STL).
 - [Servo attachment](3d_print_files/Servo_motor_attachment.SLDPRT) and [game board holder](3d_print_files/gameboard_holder.SLDPRT).
 
@@ -40,10 +44,13 @@ The [encoder MATLAB class](Matlab%20Code/Encoder_arduino.m) declares an external
 - [Extracted image](pictures/Prototype%201/Extracted%20Image.png), [detected objects](pictures/Prototype%201/Detected%20Objects.png), and [washer selection test](pictures/Prototype%201/Washer%20Selection%20Test.png).
 - [GUI test](pictures/Prototype%201/GUI%20Test.png) and [documented bug](pictures/Prototype%201/Bug.png).
 
+- [MK2 background and current image](pictures/Prototype%202/mk2_gameboard_bg_and_current_img.png), [board and well masks](pictures/Prototype%202/mk2_gameboard_boardMask_and_wellMask.png), [difference image](pictures/Prototype%202/mk2_gameboard_difference_img.png), and [labeled washer detections](pictures/Prototype%202/mk2_gui_washers_labled.png).
+
 **Hardware and demonstration**
 
 - [Electrical schematic revision 1.1](Electrical%20Schematic/ECE4950_Group18_Electrical_Schematic_Rev1.1.pdf)
 - [Test Run.mp4](Video/Test%20Run.mp4)
+- [Assembly video](Video/assembly%20with%20video%283%29.mp4)
 
 ## Opening the project
 
@@ -57,7 +64,7 @@ The [encoder MATLAB class](Matlab%20Code/Encoder_arduino.m) declares an external
 
 ## Project status
 
-**Milestone 04 prototype material uploaded.** The current GUI, controller models, encoder support code, mechanical design iterations, electrical schematic, test imagery, and demonstration video are available. This folder does not yet contain a Milestone 04 final report, measured positioning accuracy, repeatability statistics, or evidence of fully autonomous washer pickup and delivery. Those outcomes are not asserted here.
+**Milestone 04 complete.** The [final engineering report](milestone4_g18.pdf), GUI, controller models, encoder support code, mechanical design iterations, electrical schematic, test imagery, and assembly and test videos are available. The prototype demonstrates the intended integrated design concept; consistent positioning and reliable autonomous washer transfer remain limitations. Refer to the final report for the team's evaluation. The models have not been independently rebuilt or validated, and no unverified numerical performance or reliability claims are made here.
 
 ## Team
 
