@@ -13,13 +13,14 @@ Integrate the washer positioning project's MATLAB interface, camera based object
 | Area | Files and purpose |
 | --- | --- |
 | [Final engineering report](milestone4_g18.pdf) | Final design documentation, requirements evaluation, results, limitations, and recommendations |
-| [MATLAB and Simulink](Matlab%20Code/) | [Current App Designer GUI](Matlab%20Code/milestone4.mlapp), [game board model](Matlab%20Code/GameBoard_Fall26.slx), and [motor model](Matlab%20Code/MotorModel_Sp23_V22b.slx) |
+| [MATLAB and Simulink](Matlab%20Code/) | [Current App Designer GUI](Matlab%20Code/test_milestone4.mlapp), [game board model](Matlab%20Code/GameBoard_Fall26.slx), and [motor model](Matlab%20Code/MotorModel_Sp23_V22b.slx) |
 | [Encoder interface](Matlab%20Code/) | [MATLAB System object](Matlab%20Code/Encoder_arduino.m), [C++ support](Matlab%20Code/encoder_arduino.cpp), and [header](Matlab%20Code/encoder_arduino.h) for Arduino quadrature encoder readings |
 | [Electrical schematic](Electrical%20Schematic/ECE4950_Group18_Electrical_Schematic_Rev1.1.pdf) | Revision 1.1 PDF of the group electrical design |
 | [3D print files](3d_print_files/) | SolidWorks parts and STL exports for the first and second design iterations, a motor holder, servo attachment, and board holder |
 | [Prototype photos and GUI images](pictures/Prototype%201/) | Prototype photographs, camera and washer detection examples, a selection test, GUI test, and a bug image |
 | [MK2 drawings and vision evidence](pictures/Prototype%202/) | Mechanical drawings, image masks, difference images, and labeled washer detections |
-| [Recorded test](Video/Test%20Run.mp4) and [assembly video](Video/assembly%20with%20video%283%29.mp4) | Prototype operation and assembly demonstrations |
+| [Main MK2 washer sorting demonstration](Video/mk2_washer_sort_successful_main.mp4) · [MK2 sorting run 1](Video/mk2_washer_sort_successful_1.mp4) · [MK2 sorting run 2](Video/mk2_washer_sort_successful_2.mp4) | Three recorded MK2 washer sorting demonstrations |
+| [Earlier recorded test](Video/Test%20Run.mp4) and [assembly video](Video/assembly%20with%20video%283%29.mp4) | Prototype operation and assembly demonstrations |
 
 ## System architecture
 
@@ -49,22 +50,25 @@ The [encoder MATLAB class](Matlab%20Code/Encoder_arduino.m) declares an external
 **Hardware and demonstration**
 
 - [Electrical schematic revision 1.1](Electrical%20Schematic/ECE4950_Group18_Electrical_Schematic_Rev1.1.pdf)
-- [Test Run.mp4](Video/Test%20Run.mp4)
+- [Main MK2 washer sorting demonstration](Video/mk2_washer_sort_successful_main.mp4)
+- [MK2 sorting run 1](Video/mk2_washer_sort_successful_1.mp4)
+- [MK2 sorting run 2](Video/mk2_washer_sort_successful_2.mp4)
+- [Earlier test run](Video/Test%20Run.mp4)
 - [Assembly video](Video/assembly%20with%20video%283%29.mp4)
 
 ## Opening the project
 
 1. Use MATLAB with Simulink, App Designer, and the support packages needed for the project's Arduino hardware.
-2. Download the contents of `Matlab Code` together. Open `milestone4.mlapp` in App Designer and inspect `GameBoard_Fall26.slx` and `MotorModel_Sp23_V22b.slx` in Simulink.
+2. Download the contents of `Matlab Code` together. Open `test_milestone4.mlapp` in App Designer and inspect `GameBoard_Fall26.slx` and `MotorModel_Sp23_V22b.slx` in Simulink.
 3. Review model hardware settings, assigned pins, camera availability, serial connectivity, and hardware wiring before attempting deployment.
 4. Keep the encoder `.m`, `.cpp`, and `.h` sources available when building a model that uses the custom encoder block. Its `updateBuildInfo` method currently expects support sources in a sibling `src` directory, whereas the uploaded C++ and header are stored beside the MATLAB class. The source path or local directory layout may need correction before a clean rebuild.
 5. Consult the schematic rather than assuming a particular pinout from the README.
 
-**Reproducibility note:** The repository contains the native project sources, but the uploaded files have not been independently executed or validated in a clean environment. The video documents a test, not a complete quantitative acceptance test.
+**Reproducibility note:** The repository contains the native project sources, but the uploaded files have not been independently executed or validated in a clean environment. The three MK2 videos document reported successful sorting runs, not a complete quantitative acceptance test.
 
 ## Project status
 
-**Milestone 04 complete.** The [final engineering report](milestone4_g18.pdf), GUI, controller models, encoder support code, mechanical design iterations, electrical schematic, test imagery, and assembly and test videos are available. The prototype demonstrates the intended integrated design concept; consistent positioning and reliable autonomous washer transfer remain limitations. Refer to the final report for the team's evaluation. The models have not been independently rebuilt or validated, and no unverified numerical performance or reliability claims are made here.
+**Milestone 04 complete.** The [final engineering report](milestone4_g18.pdf), GUI, controller models, encoder support code, mechanical design iterations, electrical schematic, test imagery, and assembly and test videos are available. The prototype demonstrates the intended integrated design concept, with three uploaded videos identified as successful MK2 sorting runs. Consistent positioning and repeatable autonomous washer transfer remain limitations. Refer to the final report for the team's evaluation. The models have not been independently rebuilt or validated, and no unverified numerical performance or reliability claims are made here.
 
 ## Team
 
